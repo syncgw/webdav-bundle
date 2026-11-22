@@ -1,17 +1,16 @@
 {
 	"name" : "syncgw/webdav-bundle",
-	"license" : "LGPL-3.0-or-later",
+	"type" : "syncgw-bundle",
+	"homepage" : "https://github.com/syncgw/webdav-bundle",
+	"license" : "https://www.gnu.org/licenses/gpl-3.0.en.html",
 	"repositories" : [{
 			"type" : "composer",
 			"url" : "https://repo.packagist.org"
 		}
 	],
-	"type" : "syncgw-bundle",
-	"homepage" : "https://github.com/syncgw/webdav-bundle",
 	"authors" : [{
-			"name" : "Florian Däumling",
-			"homepage" : "https://github.com/toteph42",
-			"role" : "Developer"
+			"name" : "Florian Daeumling",
+			"role" : "Author"
 		}
 	],
 	"funding" : [{
@@ -19,6 +18,11 @@
 			"url" : "https://www.paypal.com/donate/?hosted_button_id=DS6VK49NAFHEQ"
 		}
 	],
+	"support" : {
+		"issues" : "https://github.com/syncgw/syncgw/issues",
+		"docs" : "https://github.com/syncgw/file-bundle",
+		"email" : "syncgw@wb28.de"
+	},
 	"require" : {
 		"php" : ">=8.1",
 		"sabre/uri" : ">=2.3.4",
@@ -30,10 +34,5 @@
 		"psr-4" : {
 			"syncgw\\webdav\\" : "src/"
 		}
-	},
-	"support" : {
-		"issues" : "https://github.com/syncgw/syncgw/issues",
-		"source" : "https://github.com/syncgw/webdav-bundle",
-		"docs" : "https://github.com/syncgw/webdav-bundle"
 	}
 }

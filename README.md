@@ -7,10 +7,12 @@
 **sync•gw** is the one and only fully portable server software available providing synchronization service between nearly any mobile device and your web server.
 
 ## WebDAV bundle for sync•gw ##
+
 Protocoll bundle were used to handle the comunication with your device. 
 The included files enables support for [CalDav](http://en.wikipedia.org/wiki/CalDAV) and [CardDav](http://en.wikipedia.org/wiki/CardDAV) protocol. 
 
 ## Installation ##
+
 To install the **sync•gw WebDAV bundle** please go to your web server base directory and enter
 
 ```bash
@@ -18,7 +20,8 @@ composer require syncgw/webdav-bundle
 ```
 
 ## License ##
-This plugin is released under the [GNU General Public License v3.0](./LICENSE).
+
+This software is released under the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
 
 ## Donation ##
 
